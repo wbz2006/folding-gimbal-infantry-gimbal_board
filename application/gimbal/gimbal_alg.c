@@ -1,4 +1,4 @@
-#include "gimbal_algorithm.h"
+#include "gimbal_alg.h"
 #include "gimbal.h"
 #include "bsp_dwt.h"
 #include "general_def.h"

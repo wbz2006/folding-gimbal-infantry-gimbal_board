@@ -1,7 +1,7 @@
 #ifndef GIMBAL_H
 #define GIMBAL_H
 
-#include "gimbal_algorithm.h"
+#include "gimbal_alg.h"
 
 extern Gimbal_Feedforward_s gimbal_ff;
 

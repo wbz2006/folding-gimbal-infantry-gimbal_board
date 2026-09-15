@@ -1,6 +1,6 @@
 // gimbal_algorithm.h
-#ifndef GIMBAL_ALGORITHM_H
-#define GIMBAL_ALGORITHM_H
+#ifndef GIMBAL_ALG_H
+#define GIMBAL_ALG_H
 
 #include "stdint.h"
 #include "ins_task.h"

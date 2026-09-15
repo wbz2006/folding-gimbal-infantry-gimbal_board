@@ -7,7 +7,7 @@
 #include "general_def.h"
 #include "bmi088.h"
 #include "can_comm.h"
-#include "gimbal_algorithm.h"
+#include "gimbal_alg.h"
 #include "serial_print.h"
 
 /*云台外设定义*/
